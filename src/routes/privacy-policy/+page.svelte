@@ -1,5 +1,5 @@
 <svelte:head>
-	<title>Privacy Policy | Trinay Cyber Technologies</title>
+	<title>Privacy Policy | Trinay Services and Solutions Pvt. Ltd</title>
 </svelte:head>
 
 <section class="page-hero watermarked">
@@ -12,10 +12,10 @@
 	<div class="shell legal-page">
 		<p class="eyebrow">Information & notices</p>
 		<h2>Information collection</h2>
-		<p>Trinay Cyber Technologies respects the privacy of our clients.</p>
+		<p>Trinay Services and Solutions Pvt. Ltd respects the privacy of our clients.</p>
 		<p>No information collected will be sold or released intentionally to the public.</p>
 		<p>
-			The following is possible information collected from Trinay Cyber Technologies' managed
+			The following is possible information collected from Trinay Services and Solutions Pvt. Ltd's managed
 			services clients and/or marketing events: Client Name, Title, Company Name, Company Address,
 			Company Email, Company Phone, and Cell Phone Number.
 		</p>

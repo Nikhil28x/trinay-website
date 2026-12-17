@@ -382,7 +382,13 @@ export const credentials = [
 export const contact = {
 	email: 'info@trinayts.com',
 	indiaPhone: '+91 99805 30772',
-	address: 'Bangalore, Karnataka, India',
+	legalName: 'Trinay Services and Solutions Pvt. Ltd',
+	addressLines: [
+		'Sy No 17, 332, 3rd Floor, Novel Office',
+		"Thimmaiah Rd, off Queen's Road",
+		'Vasanth Nagar, Bengaluru 560052',
+		'Karnataka, India'
+	],
 	facebook: 'https://www.facebook.com/trinaycybertechnologies',
 	linkedin: 'https://www.linkedin.com/company/trinay-cyber-technologies'
 };

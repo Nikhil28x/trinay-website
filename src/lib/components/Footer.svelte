@@ -39,14 +39,14 @@
 		</div>
 		<div>
 			<h2>Get in touch</h2>
-			<p>{contact.address}</p>
+			<p><strong>{contact.legalName}</strong>{#each contact.addressLines as line}<br />{line}{/each}</p>
 			<a href={`mailto:${contact.email}`}>{contact.email}</a><a
 				href={`tel:${contact.indiaPhone.replace(/\s/g, '')}`}>{contact.indiaPhone}</a
 			>
 		</div>
 	</div>
 	<div class="footer-bottom">
-		<span>© {new Date().getFullYear()} Trinay. All rights reserved.</span><span
+		<span>© {new Date().getFullYear()} {contact.legalName}. All rights reserved.</span><span
 			>Let’s work towards perfect partnership.</span
 		>
 		<div>

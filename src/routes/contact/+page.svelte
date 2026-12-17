@@ -33,8 +33,8 @@
 			>
 		</div>
 		<div>
-			<span>Location</span>
-			<p>{contact.address}</p>
+			<span>Office</span>
+			<p><strong>{contact.legalName}</strong>{#each contact.addressLines as line}<br />{line}{/each}</p>
 		</div>
 		<a class="text-link" href={contact.linkedin} target="_blank" rel="noreferrer"
 			>Connect on LinkedIn ↗</a
