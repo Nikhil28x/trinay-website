@@ -42,7 +42,7 @@
 			<p>{contact.address}</p>
 			<a href={`mailto:${contact.email}`}>{contact.email}</a><a
 				href={`tel:${contact.indiaPhone.replace(/\s/g, '')}`}>{contact.indiaPhone}</a
-			><a href={`tel:${contact.usPhone.replace(/[\s()]/g, '')}`}>{contact.usPhone}</a>
+			>
 		</div>
 	</div>
 	<div class="footer-bottom">

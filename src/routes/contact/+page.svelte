@@ -28,13 +28,8 @@
 		<h3>We’re ready to listen.</h3>
 		<div><span>Email</span><a href={`mailto:${contact.email}`}>{contact.email}</a></div>
 		<div>
-			<span>India</span><a href={`tel:${contact.indiaPhone.replace(/\s/g, '')}`}
+			<span>Phone</span><a href={`tel:${contact.indiaPhone.replace(/\s/g, '')}`}
 				>{contact.indiaPhone}</a
-			>
-		</div>
-		<div>
-			<span>United States</span><a href={`tel:${contact.usPhone.replace(/[\s()]/g, '')}`}
-				>{contact.usPhone}</a
 			>
 		</div>
 		<div>

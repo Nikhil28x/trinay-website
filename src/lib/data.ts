@@ -380,10 +380,9 @@ export const credentials = [
 ];
 // Preserved from the existing Trinay project, not copied from the reference company.
 export const contact = {
-	email: 'info@trinaytechnologies.com',
-	indiaPhone: '+91 8919674695',
-	usPhone: '+1 (531) 265-7075',
-	address: 'Guntur, Andhra Pradesh, India',
+	email: 'info@trinayts.com',
+	indiaPhone: '+91 99805 30772',
+	address: 'Bangalore, Karnataka, India',
 	facebook: 'https://www.facebook.com/trinaycybertechnologies',
 	linkedin: 'https://www.linkedin.com/company/trinay-cyber-technologies'
 };

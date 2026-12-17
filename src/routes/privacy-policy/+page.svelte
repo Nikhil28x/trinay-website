@@ -25,8 +25,8 @@
 		</p>
 		<p>
 			For more information, please contact
-			<a href="mailto:info@trinaytechnologies.com"><b>info@trinaytechnologies.com</b></a> or
-			<a href="tel:+918919674695"><b>+91 8919674695</b></a>.
+			<a href="mailto:info@trinayts.com"><b>info@trinayts.com</b></a> or
+			<a href="tel:+919980530772"><b>+91 99805 30772</b></a>.
 		</p>
 	</div>
 </section>
